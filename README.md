@@ -1,4 +1,4 @@
-# - Microsoft Rewards Bot                                                 
+# Microsoft Rewards Bot                                                 
 Original source project: User0332/rewards-farmer     
                                                                            
 I took the original project and reworked the automation to work with the Polish Microsoft Rewards interface. I also made a few changes to make the whole process easier to use.                             
