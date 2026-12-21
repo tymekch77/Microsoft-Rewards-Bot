@@ -1,8 +1,16 @@
-original source project: https://github.com/User0332/rewards-farmer?tab=readme-ov-file                                                                                                   
-Remade the farming to work on Polish Ui, aswell as making the system automatically open, when starting your pc.                                                                          
-Made it fully transparent without any tabs openning, cmds or logs, meaing the work will be made without needing any of your help                                                              
-If you need to check logs incase of any error check Microrewards.log                                                                       
-to start the system manually double click MicroRewards.vbs                                                                             
-I skipped the visual search, because in PL Ui it would take way too much work as it isnt the same as in USA and as easily done and cuz im lazy                                            
-Also the scripts for the questions works with the bing autosuggest doesnt need Ollama as it takes to much space on my pc                                                   
-For everything to work you also need Py 3.12+, edge and edge webdriver                                                
+Microsoft Rewards Bot
+Original source project: User0332/rewards-farmer
+I took the original project and reworked the automation to work with the Polish Microsoft Rewards interface. I also made a few changes to make the whole process easier to use.
+The script starts automatically with Windows, so you don't have to launch it yourself.
+Everything runs quietly in the background without opening browser tabs or command windows.
+The system keeps an activity and error log in MicroRewards.log, in case something goes wrong.
+To start it manually, simply double-click MicroRewards.vbs.
+A few things worth mentioning
+I decided to skip Visual Search because the Polish interface works differently from the US version. Adapting it would have required considerably more work than I wanted to put into this feature.
+For the question scripts, I used Bing Autosuggest instead of Ollama. This way, there's no need to download or run an additional AI model, which would take up quite a bit of disk space on my PC.
+Requirements
+To get everything working, you'll need:
+Python 3.12 or newer
+Microsoft Edge
+Microsoft Edge WebDriver
+That's pretty much it. Once everything is installed and configured, the bot can handle its daily tasks on its own.
